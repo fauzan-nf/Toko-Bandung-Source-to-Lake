@@ -1,0 +1,32 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: toko_postgres
+    environment:
+      POSTGRES_USER: toko_user
+      POSTGRES_PASSWORD: toko_password
+      POSTGRES_DB: toko_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - ./data/source:/docker-entrypoint-initdb.d/source
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - pgdata:/var/lib/postgresql/data
+
+  minio:
+    image:  pgsty/silo:latest
+    container_name: toko_minio
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    command: server /data --console-address ":9001"
+    volumes:
+      - miniodata:/data
+
+volumes:
+  pgdata:
+  miniodata:

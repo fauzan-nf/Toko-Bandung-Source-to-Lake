@@ -1,0 +1,362 @@
+[
+ {
+  "product_id": "P0001",
+  "name": "Produk 0001",
+  "category": "fashion",
+  "unit_price": 173400.0
+ },
+ {
+  "product_id": "P0002",
+  "name": "Produk 0002",
+  "category": "rumah-tangga",
+  "unit_price": 581300.0
+ },
+ {
+  "product_id": "P0003",
+  "name": "Produk 0003",
+  "category": "kecantikan",
+  "unit_price": 428500.0
+ },
+ {
+  "product_id": "P0004",
+  "name": "Produk 0004",
+  "category": "olahraga",
+  "unit_price": 342900.0
+ },
+ {
+  "product_id": "P0005",
+  "name": "Produk 0005",
+  "category": "buku",
+  "unit_price": 329100.0
+ },
+ {
+  "product_id": "P0006",
+  "name": "Produk 0006",
+  "category": "elektronik",
+  "unit_price": 714600.0
+ },
+ {
+  "product_id": "P0007",
+  "name": "Produk 0007",
+  "category": "fashion",
+  "unit_price": 816100.0
+ },
+ {
+  "product_id": "P0008",
+  "name": "Produk 0008",
+  "category": "rumah-tangga",
+  "unit_price": 172000.0
+ },
+ {
+  "product_id": "P0009",
+  "name": "Produk 0009",
+  "category": "kecantikan",
+  "unit_price": 592700.0
+ },
+ {
+  "product_id": "P0010",
+  "name": "Produk 0010",
+  "category": "olahraga",
+  "unit_price": 279000.0
+ },
+ {
+  "product_id": "P0011",
+  "name": "Produk 0011",
+  "category": "buku",
+  "unit_price": 870800.0
+ },
+ {
+  "product_id": "P0012",
+  "name": "Produk 0012",
+  "category": "elektronik",
+  "unit_price": 829100.0
+ },
+ {
+  "product_id": "P0013",
+  "name": "Produk 0013",
+  "category": "fashion",
+  "unit_price": 577700.0
+ },
+ {
+  "product_id": "P0014",
+  "name": "Produk 0014",
+  "category": "rumah-tangga",
+  "unit_price": 681200.0
+ },
+ {
+  "product_id": "P0015",
+  "name": "Produk 0015",
+  "category": "kecantikan",
+  "unit_price": 470900.0
+ },
+ {
+  "product_id": "P0016",
+  "name": "Produk 0016",
+  "category": "olahraga",
+  "unit_price": 745900.0
+ },
+ {
+  "product_id": "P0017",
+  "name": "Produk 0017",
+  "category": "buku",
+  "unit_price": 411800.0
+ },
+ {
+  "product_id": "P0018",
+  "name": "Produk 0018",
+  "category": "elektronik",
+  "unit_price": 314800.0
+ },
+ {
+  "product_id": "P0019",
+  "name": "Produk 0019",
+  "category": "fashion",
+  "unit_price": 260899.99999999997
+ },
+ {
+  "product_id": "P0020",
+  "name": "Produk 0020",
+  "category": "rumah-tangga",
+  "unit_price": 215300.0
+ },
+ {
+  "product_id": "P0021",
+  "name": "Produk 0021",
+  "category": "kecantikan",
+  "unit_price": 480300.0
+ },
+ {
+  "product_id": "P0022",
+  "name": "Produk 0022",
+  "category": "olahraga",
+  "unit_price": 396400.0
+ },
+ {
+  "product_id": "P0023",
+  "name": "Produk 0023",
+  "category": "buku",
+  "unit_price": 601900.0
+ },
+ {
+  "product_id": "P0024",
+  "name": "Produk 0024",
+  "category": "elektronik",
+  "unit_price": 26400.0
+ },
+ {
+  "product_id": "P0025",
+  "name": "Produk 0025",
+  "category": "fashion",
+  "unit_price": 411200.0
+ },
+ {
+  "product_id": "P0026",
+  "name": "Produk 0026",
+  "category": "rumah-tangga",
+  "unit_price": 338200.0
+ },
+ {
+  "product_id": "P0027",
+  "name": "Produk 0027",
+  "category": "kecantikan",
+  "unit_price": 187900.0
+ },
+ {
+  "product_id": "P0028",
+  "name": "Produk 0028",
+  "category": "olahraga",
+  "unit_price": 541500.0
+ },
+ {
+  "product_id": "P0029",
+  "name": "Produk 0029",
+  "category": "buku",
+  "unit_price": 400300.0
+ },
+ {
+  "product_id": "P0030",
+  "name": "Produk 0030",
+  "category": "elektronik",
+  "unit_price": 280500.0
+ },
+ {
+  "product_id": "P0031",
+  "name": "Produk 0031",
+  "category": "fashion",
+  "unit_price": 200300.0
+ },
+ {
+  "product_id": "P0032",
+  "name": "Produk 0032",
+  "category": "rumah-tangga",
+  "unit_price": 789000.0
+ },
+ {
+  "product_id": "P0033",
+  "name": "Produk 0033",
+  "category": "kecantikan",
+  "unit_price": 720800.0
+ },
+ {
+  "product_id": "P0034",
+  "name": "Produk 0034",
+  "category": "olahraga",
+  "unit_price": 551900.0
+ },
+ {
+  "product_id": "P0035",
+  "name": "Produk 0035",
+  "category": "buku",
+  "unit_price": 320400.0
+ },
+ {
+  "product_id": "P0036",
+  "name": "Produk 0036",
+  "category": "elektronik",
+  "unit_price": 852900.0
+ },
+ {
+  "product_id": "P0037",
+  "name": "Produk 0037",
+  "category": "fashion",
+  "unit_price": 513600.0
+ },
+ {
+  "product_id": "P0038",
+  "name": "Produk 0038",
+  "category": "rumah-tangga",
+  "unit_price": 398000.0
+ },
+ {
+  "product_id": "P0039",
+  "name": "Produk 0039",
+  "category": "kecantikan",
+  "unit_price": 811900.0
+ },
+ {
+  "product_id": "P0040",
+  "name": "Produk 0040",
+  "category": "olahraga",
+  "unit_price": 297600.0
+ },
+ {
+  "product_id": "P0041",
+  "name": "Produk 0041",
+  "category": "buku",
+  "unit_price": 631000.0
+ },
+ {
+  "product_id": "P0042",
+  "name": "Produk 0042",
+  "category": "elektronik",
+  "unit_price": 292700.0
+ },
+ {
+  "product_id": "P0043",
+  "name": "Produk 0043",
+  "category": "fashion",
+  "unit_price": 246500.0
+ },
+ {
+  "product_id": "P0044",
+  "name": "Produk 0044",
+  "category": "rumah-tangga",
+  "unit_price": 635200.0
+ },
+ {
+  "product_id": "P0045",
+  "name": "Produk 0045",
+  "category": "kecantikan",
+  "unit_price": 216700.0
+ },
+ {
+  "product_id": "P0046",
+  "name": "Produk 0046",
+  "category": "olahraga",
+  "unit_price": 451400.0
+ },
+ {
+  "product_id": "P0047",
+  "name": "Produk 0047",
+  "category": "buku",
+  "unit_price": 528300.0
+ },
+ {
+  "product_id": "P0048",
+  "name": "Produk 0048",
+  "category": "elektronik",
+  "unit_price": 182200.0
+ },
+ {
+  "product_id": "P0049",
+  "name": "Produk 0049",
+  "category": "fashion",
+  "unit_price": 662100.0
+ },
+ {
+  "product_id": "P0050",
+  "name": "Produk 0050",
+  "category": "rumah-tangga",
+  "unit_price": 500400.0
+ },
+ {
+  "product_id": "P0051",
+  "name": "Produk 0051",
+  "category": "kecantikan",
+  "unit_price": 565000.0
+ },
+ {
+  "product_id": "P0052",
+  "name": "Produk 0052",
+  "category": "olahraga",
+  "unit_price": 344300.0
+ },
+ {
+  "product_id": "P0053",
+  "name": "Produk 0053",
+  "category": "buku",
+  "unit_price": 386900.0
+ },
+ {
+  "product_id": "P0054",
+  "name": "Produk 0054",
+  "category": "elektronik",
+  "unit_price": 452900.0
+ },
+ {
+  "product_id": "P0055",
+  "name": "Produk 0055",
+  "category": "fashion",
+  "unit_price": 430900.0
+ },
+ {
+  "product_id": "P0056",
+  "name": "Produk 0056",
+  "category": "rumah-tangga",
+  "unit_price": 612900.0
+ },
+ {
+  "product_id": "P0057",
+  "name": "Produk 0057",
+  "category": "kecantikan",
+  "unit_price": 525800.0
+ },
+ {
+  "product_id": "P0058",
+  "name": "Produk 0058",
+  "category": "olahraga",
+  "unit_price": 383400.0
+ },
+ {
+  "product_id": "P0059",
+  "name": "Produk 0059",
+  "category": "buku",
+  "unit_price": 16600.0
+ },
+ {
+  "product_id": "P0060",
+  "name": "Produk 0060",
+  "category": "elektronik",
+  "unit_price": 717700.0
+ }
+]
