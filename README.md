@@ -21,13 +21,21 @@ Project ini adalah implementasi End-to-End Data Pipeline untuk Toko Bandung, men
 docker compose up -d
 ```
 **2. Extract Data (Postgres -> MinIO Raw)**
+```bash
 python -m src.extract
+```
 
 **3. Transform Data (Cleansing & Quality Gate)**
+```bash
 python -m src.transform
+```
 
 **4. Curate Data (Agregasi untuk Analis)**
+```bash
 python -m src.curate
+```
 
 **5. Jalankan Quality & Reconciliation Check**
+```bash
 python -m src.checks
+```
